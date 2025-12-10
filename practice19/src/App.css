@@ -1,0 +1,186 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* ОБЩИЙ КОНТЕЙНЕР ПРИЛОЖЕНИЯ */
+.App {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ПРИВЕТСТВИЕ */
+.greeting {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: 32px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.greeting h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.greeting p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* КАРТОЧКА ПОЛЬЗОВАТЕЛЯ */
+.user-card {
+  display: flex;
+  gap: 16px;
+  background: #ffffff;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+  align-items: center;
+}
+
+.avatar-section {
+  text-align: center;
+}
+
+.avatar-section img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-section p {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #222;
+}
+
+.user-info h3 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  color: #222;
+}
+
+.user-info p {
+  margin: 0;
+  color: #555;
+}
+
+/* СПИСОК ЗАДАЧ */
+.task-list h2 {
+  text-align: center;
+  margin-bottom: 12px;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.task-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+}
+
+.task-list li span {
+  color: #222;
+  font-weight: 500;
+}
+
+.task-list li.completed {
+  background-color: #e8f5e9;
+  border-left: 4px solid #4caf50;
+}
+
+.task-list li.pending {
+  background-color: #fff3e0;
+  border-left: 4px solid #ff9800;
+}
+
+/* СЧЁТЧИК */
+.counter {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.counter h2 {
+  margin-bottom: 12px;
+  font-size: 22px;
+  color: #222;
+}
+
+.counter p strong {
+  font-size: 28px;
+  color: #222;
+}
+
+.counter div {
+  margin-top: 12px;
+}
+
+.counter button {
+  margin: 0 6px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #4f46e5;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.counter button:hover {
+  background: #4338ca;
+}
