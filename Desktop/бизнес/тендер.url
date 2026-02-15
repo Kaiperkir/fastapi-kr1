@@ -1,0 +1,5 @@
+[{000214A0-0000-0000-C000-000000000046}]
+Prop3=19,11
+[InternetShortcut]
+IDList=
+URL=https://it2-auth.rts-tender.ru/Account/Login?ReturnUrl=%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3Dit1_test%26redirect_uri%3Dhttps%253A%252F%252Fi.rts-tender.ru%252Fmain%252Fsso%252FLogin.aspx%26response_mode%3Dform_post%26response_type%3Dcode%2520id_toke
