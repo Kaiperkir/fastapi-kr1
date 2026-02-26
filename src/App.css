@@ -1,0 +1,262 @@
+/* ФОН СТРАНИЦЫ */
+body {
+  margin: 0;
+  background-color: #111827;
+  color: #f9fafb;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* ОБЩИЙ КОНТЕЙНЕР ПРИЛОЖЕНИЯ */
+.App {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ПРИВЕТСТВИЕ */
+.greeting {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  padding: 32px;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.greeting h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.greeting p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* КАРТОЧКА ПОЛЬЗОВАТЕЛЯ */
+.user-card {
+  display: flex;
+  gap: 16px;
+  background: #ffffff;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+  align-items: center;
+}
+
+.avatar-section {
+  text-align: center;
+}
+
+.avatar-section img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-section p {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #222;
+}
+
+.user-info h3 {
+  margin: 0 0 4px;
+  font-size: 20px;
+  color: #222;
+}
+
+.user-info p {
+  margin: 0;
+  color: #555;
+}
+
+/* СПИСОК ЗАДАЧ */
+.task-list {
+  margin-top: 16px;
+  margin-bottom: 24px;
+  padding: 16px;
+  border-radius: 12px;
+  background: #1f2937;
+}
+
+.task-list h2 {
+  text-align: center;
+  margin-bottom: 12px;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.task-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+}
+
+.task-list li span {
+  color: #222;
+  font-weight: 500;
+}
+
+.task-list li.completed {
+  background-color: #e8f5e9;
+  border-left: 4px solid #4caf50;
+}
+
+.task-list li.pending {
+  background-color: #fff3e0;
+  border-left: 4px solid #ff9800;
+}
+
+/* СЧЁТЧИК */
+.counter {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  color: #111827;
+}
+
+.counter h2 {
+  margin-bottom: 12px;
+  font-size: 22px;
+  color: #111827;
+}
+
+.counter p strong {
+  font-size: 28px;
+  color: #111827;
+}
+
+.counter div {
+  margin-top: 12px;
+}
+
+.counter button {
+  margin: 0 6px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #4f46e5;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.counter button:hover {
+  background: #4338ca;
+}
+
+/* ФОРМА РЕГИСТРАЦИИ */
+.registration-form {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  color: #111827;
+}
+
+.registration-form h2 {
+  margin-bottom: 16px;
+  text-align: center;
+  color: #111827;
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.form-group input::placeholder {
+  color: #6b7280;
+}
+
+.registration-form button[type='submit'] {
+  margin-top: 8px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #4f46e5;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.registration-form button[type='submit']:hover {
+  background: #4338ca;
+}
+
+.error {
+  display: block;
+  margin-top: 4px;
+  color: #e11d48;
+  font-size: 12px;
+}
+
+/* COLOR PICKER */
+.color-picker {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  color: #111827;
+}
+
+.color-picker h2 {
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.color-display {
+  margin: 10px auto;
+}
+
+.color-controls h3 {
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+.color-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
